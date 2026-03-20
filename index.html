@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LFAN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Lost & Found AI Network</h1>
+
+<div>
+    <h2>Report Lost Item</h2>
+    <input id="lostItem" placeholder="Item name">
+    <input id="lostDesc" placeholder="Description">
+    <input id="lostLoc" placeholder="Location">
+    <button onclick="reportLost()">Submit</button>
+</div>
+
+<div>
+    <h2>Report Found Item</h2>
+    <input id="foundItem" placeholder="Item name">
+    <input id="foundDesc" placeholder="Description">
+    <input id="foundLoc" placeholder="Location">
+    <button onclick="reportFound()">Submit</button>
+</div>
+
+<h2>Matches</h2>
+<ul id="results"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
